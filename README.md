@@ -2,7 +2,7 @@
 University of Texas at Austin Alum<br/> 
 Data Analysis | Python | SQL | Jupyter | Tableau<br/> 
 Currently educating myself on urbanism, consumerism, mobility, and materialism
-## Projects
+## Food for thought
 - [Independent Travel Project](https://github.com/sadiegberg/independent-travel-project) — Excel, SQL (SQLite), Tableau
 - [Lime Scooter Analysis](https://github.com/sadiegberg/Lime-Scooter-Analysis) — Python, Pandas, Matplotlib
 - [Israel Transit Analysis](https://github.com/sadiegberg/israel-transit-analysis) — Python, Pandas, Jupyter
