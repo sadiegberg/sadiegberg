@@ -1,6 +1,6 @@
 # Sadie Greenberg
 University of Texas at Austin Alum<br/> 
-Data Analyst | Python | SQL | Jupyter | Tableau<br/> 
+Data Analysis | Python | SQL | Jupyter | Tableau<br/> 
 Currently educating myself on urbanism, consumerism, mobility, and materialism
 ## Projects
 - [Independent Travel Project](https://github.com/sadiegberg/independent-travel-project) — Excel, SQL (SQLite), Tableau
